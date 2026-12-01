@@ -128,23 +128,23 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="l0" x="190" y="75" width="12" height="12" rx="2"/>
 <rect class="l0" x="190" y="90" width="12" height="12" rx="2"/>
 <rect class="l1" x="190" y="105" width="12" height="12" rx="2"/>
-<rect class="l2" x="190" y="120" width="12" height="12" rx="2"/>
+<rect class="l1" x="190" y="120" width="12" height="12" rx="2"/>
 </g>
 <g class="w" style="animation-delay:495ms">
 <rect class="l1" x="205" y="30" width="12" height="12" rx="2"/>
 <rect class="l1" x="205" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="205" y="60" width="12" height="12" rx="2"/>
-<rect class="l2" x="205" y="75" width="12" height="12" rx="2"/>
+<rect class="l1" x="205" y="75" width="12" height="12" rx="2"/>
 <rect class="l1" x="205" y="90" width="12" height="12" rx="2"/>
 <rect class="l1" x="205" y="105" width="12" height="12" rx="2"/>
-<rect class="l3" x="205" y="120" width="12" height="12" rx="2"/>
+<rect class="l2" x="205" y="120" width="12" height="12" rx="2"/>
 </g>
 <g class="w" style="animation-delay:540ms">
 <rect class="l1" x="220" y="30" width="12" height="12" rx="2"/>
 <rect class="l1" x="220" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="220" y="60" width="12" height="12" rx="2"/>
 <rect class="l1" x="220" y="75" width="12" height="12" rx="2"/>
-<rect class="l2" x="220" y="90" width="12" height="12" rx="2"/>
+<rect class="l1" x="220" y="90" width="12" height="12" rx="2"/>
 <rect class="l1" x="220" y="105" width="12" height="12" rx="2"/>
 <rect class="l1" x="220" y="120" width="12" height="12" rx="2"/>
 </g>
@@ -153,14 +153,14 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="l1" x="235" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="235" y="60" width="12" height="12" rx="2"/>
 <rect class="l1" x="235" y="75" width="12" height="12" rx="2"/>
-<rect class="l2" x="235" y="90" width="12" height="12" rx="2"/>
+<rect class="l1" x="235" y="90" width="12" height="12" rx="2"/>
 <rect class="l1" x="235" y="105" width="12" height="12" rx="2"/>
 <rect class="l1" x="235" y="120" width="12" height="12" rx="2"/>
 </g>
 <g class="w" style="animation-delay:630ms">
 <rect class="l1" x="250" y="30" width="12" height="12" rx="2"/>
-<rect class="l2" x="250" y="45" width="12" height="12" rx="2"/>
-<rect class="l2" x="250" y="60" width="12" height="12" rx="2"/>
+<rect class="l1" x="250" y="45" width="12" height="12" rx="2"/>
+<rect class="l1" x="250" y="60" width="12" height="12" rx="2"/>
 <rect class="l1" x="250" y="75" width="12" height="12" rx="2"/>
 <rect class="l1" x="250" y="90" width="12" height="12" rx="2"/>
 <rect class="l1" x="250" y="105" width="12" height="12" rx="2"/>
@@ -243,7 +243,7 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="l1" x="385" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="385" y="60" width="12" height="12" rx="2"/>
 <rect class="l0" x="385" y="75" width="12" height="12" rx="2"/>
-<rect class="l2" x="385" y="90" width="12" height="12" rx="2"/>
+<rect class="l1" x="385" y="90" width="12" height="12" rx="2"/>
 <rect class="l1" x="385" y="105" width="12" height="12" rx="2"/>
 <rect class="l0" x="385" y="120" width="12" height="12" rx="2"/>
 </g>
@@ -289,14 +289,14 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="l1" x="460" y="60" width="12" height="12" rx="2"/>
 <rect class="l1" x="460" y="75" width="12" height="12" rx="2"/>
 <rect class="l1" x="460" y="90" width="12" height="12" rx="2"/>
-<rect class="l2" x="460" y="105" width="12" height="12" rx="2"/>
+<rect class="l1" x="460" y="105" width="12" height="12" rx="2"/>
 <rect class="l1" x="460" y="120" width="12" height="12" rx="2"/>
 </g>
 <g class="w" style="animation-delay:1305ms">
 <rect class="l1" x="475" y="30" width="12" height="12" rx="2"/>
 <rect class="l1" x="475" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="475" y="60" width="12" height="12" rx="2"/>
-<rect class="l2" x="475" y="75" width="12" height="12" rx="2"/>
+<rect class="l1" x="475" y="75" width="12" height="12" rx="2"/>
 <rect class="l1" x="475" y="90" width="12" height="12" rx="2"/>
 <rect class="l1" x="475" y="105" width="12" height="12" rx="2"/>
 <rect class="l1" x="475" y="120" width="12" height="12" rx="2"/>
@@ -341,7 +341,7 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="l1" x="550" y="30" width="12" height="12" rx="2"/>
 <rect class="l1" x="550" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="550" y="60" width="12" height="12" rx="2"/>
-<rect class="l2" x="550" y="75" width="12" height="12" rx="2"/>
+<rect class="l1" x="550" y="75" width="12" height="12" rx="2"/>
 <rect class="l1" x="550" y="90" width="12" height="12" rx="2"/>
 <rect class="l1" x="550" y="105" width="12" height="12" rx="2"/>
 <rect class="l1" x="550" y="120" width="12" height="12" rx="2"/>
@@ -383,7 +383,7 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="l1" x="610" y="120" width="12" height="12" rx="2"/>
 </g>
 <g class="w" style="animation-delay:1755ms">
-<rect class="l2" x="625" y="30" width="12" height="12" rx="2"/>
+<rect class="l1" x="625" y="30" width="12" height="12" rx="2"/>
 <rect class="l1" x="625" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="625" y="60" width="12" height="12" rx="2"/>
 <rect class="l1" x="625" y="75" width="12" height="12" rx="2"/>
@@ -422,7 +422,7 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="l1" x="685" y="30" width="12" height="12" rx="2"/>
 <rect class="l1" x="685" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="685" y="60" width="12" height="12" rx="2"/>
-<rect class="l2" x="685" y="75" width="12" height="12" rx="2"/>
+<rect class="l1" x="685" y="75" width="12" height="12" rx="2"/>
 <rect class="l1" x="685" y="90" width="12" height="12" rx="2"/>
 <rect class="l0" x="685" y="105" width="12" height="12" rx="2"/>
 <rect class="l0" x="685" y="120" width="12" height="12" rx="2"/>
@@ -431,7 +431,7 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="l0" x="700" y="30" width="12" height="12" rx="2"/>
 <rect class="l1" x="700" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="700" y="60" width="12" height="12" rx="2"/>
-<rect class="l3" x="700" y="75" width="12" height="12" rx="2"/>
+<rect class="l2" x="700" y="75" width="12" height="12" rx="2"/>
 <rect class="l1" x="700" y="90" width="12" height="12" rx="2"/>
 <rect class="l1" x="700" y="105" width="12" height="12" rx="2"/>
 <rect class="l1" x="700" y="120" width="12" height="12" rx="2"/>
@@ -440,8 +440,8 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="l1" x="715" y="30" width="12" height="12" rx="2"/>
 <rect class="l1" x="715" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="715" y="60" width="12" height="12" rx="2"/>
-<rect class="l2" x="715" y="75" width="12" height="12" rx="2"/>
-<rect class="l2" x="715" y="90" width="12" height="12" rx="2"/>
+<rect class="l1" x="715" y="75" width="12" height="12" rx="2"/>
+<rect class="l1" x="715" y="90" width="12" height="12" rx="2"/>
 <rect class="l1" x="715" y="105" width="12" height="12" rx="2"/>
 <rect class="l1" x="715" y="120" width="12" height="12" rx="2"/>
 </g>
@@ -465,7 +465,7 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 </g>
 <g class="w" style="animation-delay:2160ms">
 <rect class="l1" x="760" y="30" width="12" height="12" rx="2"/>
-<rect class="l2" x="760" y="45" width="12" height="12" rx="2"/>
+<rect class="l1" x="760" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="760" y="60" width="12" height="12" rx="2"/>
 <rect class="l1" x="760" y="75" width="12" height="12" rx="2"/>
 <rect class="l1" x="760" y="90" width="12" height="12" rx="2"/>
@@ -474,15 +474,15 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 </g>
 <g class="w" style="animation-delay:2205ms">
 <rect class="l4" x="775" y="30" width="12" height="12" rx="2"/>
-<rect class="l4" x="775" y="45" width="12" height="12" rx="2"/>
-<rect class="l2" x="775" y="60" width="12" height="12" rx="2"/>
+<rect class="l2" x="775" y="45" width="12" height="12" rx="2"/>
+<rect class="l1" x="775" y="60" width="12" height="12" rx="2"/>
 <rect class="l1" x="775" y="75" width="12" height="12" rx="2"/>
 <rect class="l1" x="775" y="90" width="12" height="12" rx="2"/>
 <rect class="l1" x="775" y="105" width="12" height="12" rx="2"/>
-<rect class="l4" x="775" y="120" width="12" height="12" rx="2"/>
+<rect class="l3" x="775" y="120" width="12" height="12" rx="2"/>
 </g>
 <g class="w" style="animation-delay:2250ms">
-<rect class="l4" x="790" y="30" width="12" height="12" rx="2"/>
+<rect class="l2" x="790" y="30" width="12" height="12" rx="2"/>
 <rect class="l1" x="790" y="45" width="12" height="12" rx="2"/>
 <rect class="l1" x="790" y="60" width="12" height="12" rx="2"/>
 <rect class="l0" x="790" y="75" width="12" height="12" rx="2"/>
@@ -493,15 +493,16 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <g class="w" style="animation-delay:2295ms">
 <rect class="l0" x="805" y="30" width="12" height="12" rx="2"/>
 <rect class="l0" x="805" y="45" width="12" height="12" rx="2"/>
-<rect class="l2" x="805" y="60" width="12" height="12" rx="2"/>
-<rect class="l3" x="805" y="75" width="12" height="12" rx="2"/>
-<rect class="l2" x="805" y="90" width="12" height="12" rx="2"/>
-<rect class="l2" x="805" y="105" width="12" height="12" rx="2"/>
+<rect class="l1" x="805" y="60" width="12" height="12" rx="2"/>
+<rect class="l2" x="805" y="75" width="12" height="12" rx="2"/>
+<rect class="l1" x="805" y="90" width="12" height="12" rx="2"/>
+<rect class="l1" x="805" y="105" width="12" height="12" rx="2"/>
 <rect class="l1" x="805" y="120" width="12" height="12" rx="2"/>
 </g>
 <g class="w" style="animation-delay:2340ms">
 <rect class="l1" x="820" y="30" width="12" height="12" rx="2"/>
 <rect class="l1" x="820" y="45" width="12" height="12" rx="2"/>
+<rect class="l4" x="820" y="60" width="12" height="12" rx="2"/>
 </g>
 <text class="m" x="832" y="163" font-size="10" font-weight="400" text-anchor="end">More</text>
 <rect class="l0" x="728" y="153" width="12" height="12" rx="2"/>
