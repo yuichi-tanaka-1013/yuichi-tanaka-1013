@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="848" height="252" viewBox="0 0 848 252" role="img" aria-labelledby="title">
-<title id="title">7,265 contributions in the last year, with totals by month and by weekday</title>
+<title id="title">6,989 contributions in the last year, with totals by month and by weekday</title>
 <style>
 text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 .bg{fill:#ffffff;stroke:#d1d9e0}
@@ -14,30 +14,30 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 </style>
 <rect class="bg" x="0.5" y="0.5" width="847" height="251" rx="12"/>
 <text class="m" x="28" y="38" font-size="14" font-weight="600" text-anchor="start">Contributions in the last year</text>
-<text class="t" x="28" y="92" font-size="48" font-weight="700" text-anchor="start">7,265</text>
+<text class="t" x="28" y="92" font-size="48" font-weight="700" text-anchor="start">6,989</text>
 <text class="m" x="28" y="116" font-size="13" font-weight="400" text-anchor="start">Dec 2025 to Dec 2026</text>
 <text class="m" x="28" y="150" font-size="12" font-weight="600" text-anchor="start">By weekday</text>
 <text class="m" x="47" y="170" font-size="11" font-weight="400" text-anchor="middle">Sun</text>
-<rect class="l2" x="28" y="177" width="38" height="28" rx="4"/>
-<text class="t" x="47" y="222" font-size="11" font-weight="400" text-anchor="middle">1,057</text>
+<rect class="l1" x="28" y="177" width="38" height="28" rx="4"/>
+<text class="t" x="47" y="222" font-size="11" font-weight="400" text-anchor="middle">942</text>
 <text class="m" x="91" y="170" font-size="11" font-weight="400" text-anchor="middle">Mon</text>
 <rect class="l1" x="72" y="177" width="38" height="28" rx="4"/>
-<text class="t" x="91" y="222" font-size="11" font-weight="400" text-anchor="middle">956</text>
+<text class="t" x="91" y="222" font-size="11" font-weight="400" text-anchor="middle">899</text>
 <text class="m" x="135" y="170" font-size="11" font-weight="400" text-anchor="middle">Tue</text>
 <rect class="l3" x="116" y="177" width="38" height="28" rx="4"/>
-<text class="t" x="135" y="222" font-size="11" font-weight="400" text-anchor="middle">1,227</text>
+<text class="t" x="135" y="222" font-size="11" font-weight="400" text-anchor="middle">1,192</text>
 <text class="m" x="179" y="170" font-size="11" font-weight="400" text-anchor="middle">Wed</text>
 <rect class="l4" x="160" y="177" width="38" height="28" rx="4"/>
-<text class="t" x="179" y="222" font-size="11" font-weight="400" text-anchor="middle">1,483</text>
+<text class="t" x="179" y="222" font-size="11" font-weight="400" text-anchor="middle">1,451</text>
 <text class="m" x="223" y="170" font-size="11" font-weight="400" text-anchor="middle">Thu</text>
 <rect class="l1" x="204" y="177" width="38" height="28" rx="4"/>
-<text class="t" x="223" y="222" font-size="11" font-weight="400" text-anchor="middle">908</text>
+<text class="t" x="223" y="222" font-size="11" font-weight="400" text-anchor="middle">915</text>
 <text class="m" x="267" y="170" font-size="11" font-weight="400" text-anchor="middle">Fri</text>
 <rect class="l1" x="248" y="177" width="38" height="28" rx="4"/>
-<text class="t" x="267" y="222" font-size="11" font-weight="400" text-anchor="middle">789</text>
+<text class="t" x="267" y="222" font-size="11" font-weight="400" text-anchor="middle">780</text>
 <text class="m" x="311" y="170" font-size="11" font-weight="400" text-anchor="middle">Sat</text>
 <rect class="l1" x="292" y="177" width="38" height="28" rx="4"/>
-<text class="t" x="311" y="222" font-size="11" font-weight="400" text-anchor="middle">845</text>
+<text class="t" x="311" y="222" font-size="11" font-weight="400" text-anchor="middle">810</text>
 <text class="m" x="388" y="38" font-size="14" font-weight="600" text-anchor="start">By month</text>
 <line class="axis" x1="388" y1="205.5" x2="820" y2="205.5" stroke-width="1"/>
 <rect class="l3" x="394.3" y="203" width="20.6" height="2" rx="3"/>
@@ -48,8 +48,8 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <text class="t" x="437.846" y="195" font-size="10" font-weight="400" text-anchor="middle">66</text>
 <text class="m" x="437.846" y="222" font-size="11" font-weight="400" text-anchor="middle">Jan</text>
 <text class="m" x="437.846" y="237" font-size="10" font-weight="400" text-anchor="middle">2026</text>
-<rect class="l3" x="460.8" y="176" width="20.6" height="29" rx="3"/>
-<text class="t" x="471.077" y="170" font-size="10" font-weight="400" text-anchor="middle">464</text>
+<rect class="l3" x="460.8" y="177" width="20.6" height="28" rx="3"/>
+<text class="t" x="471.077" y="171" font-size="10" font-weight="400" text-anchor="middle">449</text>
 <text class="m" x="471.077" y="222" font-size="11" font-weight="400" text-anchor="middle">Feb</text>
 <rect class="l3" x="494.0" y="174" width="20.6" height="31" rx="3"/>
 <text class="t" x="504.308" y="168" font-size="10" font-weight="400" text-anchor="middle">495</text>
@@ -63,11 +63,11 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="l3" x="593.7" y="184" width="20.6" height="21" rx="3"/>
 <text class="t" x="604" y="178" font-size="10" font-weight="400" text-anchor="middle">330</text>
 <text class="m" x="604" y="222" font-size="11" font-weight="400" text-anchor="middle">Jun</text>
-<rect class="l3" x="626.9" y="171" width="20.6" height="34" rx="3"/>
-<text class="t" x="637.231" y="165" font-size="10" font-weight="400" text-anchor="middle">544</text>
+<rect class="l3" x="626.9" y="180" width="20.6" height="25" rx="3"/>
+<text class="t" x="637.231" y="174" font-size="10" font-weight="400" text-anchor="middle">402</text>
 <text class="m" x="637.231" y="222" font-size="11" font-weight="400" text-anchor="middle">Jul</text>
-<rect class="l3" x="660.2" y="178" width="20.6" height="27" rx="3"/>
-<text class="t" x="670.462" y="172" font-size="10" font-weight="400" text-anchor="middle">422</text>
+<rect class="l3" x="660.2" y="188" width="20.6" height="17" rx="3"/>
+<text class="t" x="670.462" y="182" font-size="10" font-weight="400" text-anchor="middle">275</text>
 <text class="m" x="670.462" y="222" font-size="11" font-weight="400" text-anchor="middle">Aug</text>
 <rect class="l3" x="693.4" y="188" width="20.6" height="17" rx="3"/>
 <text class="t" x="703.692" y="182" font-size="10" font-weight="400" text-anchor="middle">263</text>
@@ -78,7 +78,7 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="l3" x="759.9" y="92" width="20.6" height="113" rx="3"/>
 <text class="t" x="770.154" y="86" font-size="10" font-weight="400" text-anchor="middle">1,784</text>
 <text class="m" x="770.154" y="222" font-size="11" font-weight="400" text-anchor="middle">Nov</text>
-<rect class="l3" x="793.1" y="99" width="20.6" height="106" rx="3"/>
-<text class="t" x="803.385" y="93" font-size="10" font-weight="400" text-anchor="middle">1,670</text>
+<rect class="l3" x="793.1" y="97" width="20.6" height="108" rx="3"/>
+<text class="t" x="803.385" y="91" font-size="10" font-weight="400" text-anchor="middle">1,698</text>
 <text class="m" x="803.385" y="222" font-size="11" font-weight="400" text-anchor="middle">Dec</text>
 </svg>
